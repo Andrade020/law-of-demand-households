@@ -42,7 +42,7 @@ Figure 4 that is not used in the paper.
 | Critical rich-household weight 29.23 (Theorem 3) | `elevacao/dirL/sims/t4_richspike.py` |
 | Robust stability frequencies, 4 of 214 (Online Supplement, Section S4) | `elevacao/dirL/sims/stability_robust.py`, which certifies the four cases with Lyapunov certificates (`elevacao/dirL/sims/t4_stability.py` only searches for instability and leaves them unclassified) |
 | Robust stability frequencies, 39 of 2,247 (Online Supplement, Section S4) | `elevacao/dirL/sims/stability_robust.py` |
-| Full-space threshold condition in the adding-up benchmark (Section 3 and Appendix B) | `elevacao/paper/scripts_rev2/check_full_space_threshold.py` |
+| Full-space threshold condition in the adding-up benchmark (Section 3 and Appendix C) | `elevacao/paper/scripts_rev2/check_full_space_threshold.py` |
 | Additive imputation: Figure 4 solid lines, margins, Engel-slope noise (Section 7 and Online Supplement S5); audit of the indeterminacy band (no market of Figure 4 falls in it; output in `e9_audit.out`) | `elevacao/dirL/emp/e9_full_margin.py` |
 | Multiplicative imputation (cubic and spline): Figure 4 dashed lines, full-sample certificate and mean penalty, certificate by cell (Section 7) | `elevacao/dirL/emp/e16_multiplicative.py` |
 | Table 1: five imputations on the same 300 markets (additive, multiplicative, multiplicative spline, PPML), decomposition of failures into common block, Schur penalty and rare block, margins; PPML full-sample and cell certificates (Section 7) | `elevacao/dirL/emp/e17_ppml_schur.py` (additive-spline row from `e15_imputations.py`, part B) |
