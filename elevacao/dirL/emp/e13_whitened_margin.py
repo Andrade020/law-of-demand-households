@@ -3,7 +3,7 @@
 (A) Whitened population margin of Theorem orderL: lambda = lambda_min(E sym[(X+G)X']), with
     X = sqrt(r) (1, Omega^{-1/2}(Ps-m)), G = sqrt(r) (0, Omega^{-1/2}(h-s)), r = w/E w, survey weights.
     Also the raw conditioning ratio of the centred block reported before.
-(B) Same markets as e12 (same seed and draw loop), k/L = 3: for failing markets,
+(B) A separate run of markets with its own seed (not the markets of e12), k/L = 3: for failing markets,
     - share with a nonpositive diagonal entry of M (a single good fails on its own), and the buyer count of
       such goods;
     - eigenvector mass on goods with <= 3 buyers, unscaled and after unit-diagonal rescaling restricted to
