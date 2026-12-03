@@ -1,0 +1,9 @@
+(A) level 3 L=11: whitened margin lambda=0.741; raw conditioning of share covariance 4.66e-03
+(A) level 4 L=59: whitened margin lambda=0.750; raw conditioning of share covariance 3.67e-04
+(A) level 5 L=88: whitened margin lambda=0.521; raw conditioning of share covariance 1.38e-05
+(A) level 6 L=132: whitened margin lambda=0.500; raw conditioning of share covariance 8.65e-06
+(B) level 3 k/L=3: pass 0.940; failing 18; with a nonpositive diagonal 0.67 (on a <=3-buyer good 0.56; median buyers of such goods 2.0); eigvec mass on <=3-buyer goods unscaled 0.76 vs share 0.07; rescaled (positive-diagonal failures, n=6) 0.27; C PD but full test fails 2/18
+(B) level 4 k/L=3: pass 0.320; failing 204; with a nonpositive diagonal 0.75 (on a <=3-buyer good 0.59; median buyers of such goods 2.0); eigvec mass on <=3-buyer goods unscaled 0.60 vs share 0.04; rescaled (positive-diagonal failures, n=50) 0.20; C PD but full test fails 2/204
+(B) level 6 k/L=3: pass 0.010; failing 297; with a nonpositive diagonal 0.86 (on a <=3-buyer good 0.72; median buyers of such goods 2.0); eigvec mass on <=3-buyer goods unscaled 0.28 vs share 0.04; rescaled (positive-diagonal failures, n=41) 0.18; C PD but full test fails 0/297
+(C) level 4 k/L=3 paired 300 draws: baseline 0.337, published homothetic 0.873, constrained homothetic 0.877; numerically indeterminate (|lmin|/lmax<1e-10) 0/4/4
+(C) level 4 k/L=5 paired 300 draws: baseline 0.527, published homothetic 0.970, constrained homothetic 0.970; numerically indeterminate (|lmin|/lmax<1e-10) 0/4/4

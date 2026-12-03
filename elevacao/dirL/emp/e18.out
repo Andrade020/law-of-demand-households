@@ -1,0 +1,12 @@
+(A) level 6 mult: lambda_min/lambda_max point 1.88e-06; bootstrap 5/50/95 pct 2.71e-07/1.74e-06/3.15e-06; share negative 0.000
+(A) level 6 mult_rcs: lambda_min/lambda_max point -8.94e-07; bootstrap 5/50/95 pct -1.07e-05/-1.02e-06/1.56e-06; share negative 0.620
+(B) level 4 add_rcs: pass 97; common 112, Schur 18, rare 73; indeterminate 0; margin q90 0.05214, max 0.3210
+(B) level 4 additive: pass 92; common 112, Schur 22, rare 74; indeterminate 0; margin q90 0.04440, max 0.2031
+(B) level 4 mult: pass 251; common 26, Schur 19, rare 4; indeterminate 0; margin q90 0.00050, max 0.0160
+(B) level 4 mult_rcs: pass 211; common 51, Schur 22, rare 16; indeterminate 0; margin q90 0.00233, max 0.3724
+(B) level 4 ppml: pass 259; common 27, Schur 13, rare 1; indeterminate 0; margin q90 0.00022, max 0.0088
+(B) level 6 add_rcs: pass 1; common 284, Schur 2, rare 13; indeterminate 0; margin q90 0.04578, max 0.1407
+(B) level 6 additive: pass 1; common 283, Schur 3, rare 13; indeterminate 0; margin q90 0.03604, max 0.0992
+(B) level 6 mult: pass 80; common 155, Schur 41, rare 24; indeterminate 0; margin q90 0.00129, max 0.0328
+(B) level 6 mult_rcs: pass 33; common 193, Schur 31, rare 43; indeterminate 0; margin q90 0.02060, max 0.3532
+(B) level 6 ppml: pass 186; common 31, Schur 41, rare 42; indeterminate 1; margin q90 0.00222, max 0.0140

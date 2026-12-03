@@ -1,0 +1,4 @@
+level 3 L=11: lambda_min(C)=2.036e-04 (relative 4.771e-03), mean penalty=0.315 (needs <4), lambda_min(M)=1.952e-04, population PD=True
+level 4 L=59: lambda_min(C)=8.311e-06 (relative 2.955e-04), mean penalty=0.301 (needs <4), lambda_min(M)=8.173e-06, population PD=True
+level 5 L=88: lambda_min(C)=2.878e-07 (relative 1.030e-05), mean penalty=0.786 (needs <4), lambda_min(M)=2.846e-07, population PD=True
+level 6 L=132: lambda_min(C)=1.832e-07 (relative 6.528e-06), mean penalty=0.857 (needs <4), lambda_min(M)=1.819e-07, population PD=True

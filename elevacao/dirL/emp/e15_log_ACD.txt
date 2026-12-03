@@ -1,0 +1,11 @@
+(D) level 3 L=11: categories with fewer than 30 national buyers 0
+(A) level 3 L=11: 45 eligible cells; all goods bought in 45; all-goods certificate passes in 45; active-goods certificate passes in 45 (indeterminate 0)
+(C) level 3: psi2 of v'G max 3.13, median 1.15; ratio psi2/sd max 12.7, median 5.5 (Gaussian 1.63); relative income r: max 19.1, 99.9 pct 9.2
+(D) level 4 L=59: categories with fewer than 30 national buyers 0
+(A) level 4 L=59: 14 eligible cells; all goods bought in 10; all-goods certificate passes in 10; active-goods certificate passes in 14 (indeterminate 0)
+(C) level 4: psi2 of v'G max 8.78, median 2.01; ratio psi2/sd max 29.2, median 7.0 (Gaussian 1.63); relative income r: max 19.1, 99.9 pct 9.2
+(D) level 5 L=88: categories with fewer than 30 national buyers 0
+(C) level 5: psi2 of v'G max 13.60, median 2.21; ratio psi2/sd max 30.6, median 6.2 (Gaussian 1.63); relative income r: max 19.1, 99.9 pct 9.2
+(D) level 6 L=132: categories with fewer than 30 national buyers 0
+(A) level 6 L=132: 21 eligible cells; all goods bought in 8; all-goods certificate passes in 2; active-goods certificate passes in 5 (indeterminate 0)
+(C) level 6: psi2 of v'G max 18.51, median 2.74; ratio psi2/sd max 31.7, median 7.0 (Gaussian 1.63); relative income r: max 19.1, 99.9 pct 9.2

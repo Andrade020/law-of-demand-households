@@ -1,0 +1,15 @@
+level 3 L=11 k=33: coverage 1.000; active goods mean 11.0, min 11, max 11
+   additive: active pass 0.933; all-goods pass 0.933
+   mult: active pass 0.983; all-goods pass 0.983
+   ppml: active pass 0.987; all-goods pass 0.987
+   homothetic h=s: active pass 1.000; all-goods pass 1.000
+level 4 L=59 k=177: coverage 0.210; active goods mean 57.9, min 56, max 59
+   additive: active pass 0.307; all-goods pass 0.040
+   mult: active pass 0.837; all-goods pass 0.157
+   ppml: active pass 0.863; all-goods pass 0.157
+   homothetic h=s: active pass 0.997; all-goods pass 0.207
+level 6 L=132 k=396: coverage 0.047; active goods mean 129.1, min 121, max 132
+   additive: active pass 0.003; all-goods pass 0.000
+   mult: active pass 0.267; all-goods pass 0.003
+   ppml: active pass 0.620; all-goods pass 0.007
+   homothetic h=s: active pass 0.963; all-goods pass 0.047

@@ -1,0 +1,15 @@
+(A) level 3 L=11 ppml: negative marginal shares 0.0006; elasticity 1/50/99 pct 0.38/1.01/1.49, min -0.92; full sample PD True (lambda_min 1.92e-04), mean penalty 0.296; cells 45: covered 45, all-goods pass 45, active pass 45
+(B,C) level 3 k/L=3 additive: pass 0.933 (indeterminate 0); failing 20: common block fails 13, both blocks pass but joint fails 1, rare block fails 6; margin q90 0.000, max 0.021
+(B,C) level 3 k/L=3 mult: pass 0.983 (indeterminate 0); failing 5: common block fails 5, both blocks pass but joint fails 0, rare block fails 0; margin q90 0.000, max 0.011
+(B,C) level 3 k/L=3 mult_rcs: pass 0.983 (indeterminate 0); failing 5: common block fails 5, both blocks pass but joint fails 0, rare block fails 0; margin q90 0.000, max 0.005
+(B,C) level 3 k/L=3 ppml: pass 0.987 (indeterminate 0); failing 4: common block fails 3, both blocks pass but joint fails 1, rare block fails 0; margin q90 0.000, max 0.014
+(A) level 4 L=59 ppml: negative marginal shares 0.0007; elasticity 1/50/99 pct 0.42/0.95/1.50, min -1.15; full sample PD True (lambda_min 4.09e-06), mean penalty 0.319; cells 14: covered 10, all-goods pass 10, active pass 14
+(B,C) level 4 k/L=3 additive: pass 0.307 (indeterminate 0); failing 208: common block fails 112, both blocks pass but joint fails 22, rare block fails 74; margin q90 0.044, max 0.203
+(B,C) level 4 k/L=3 mult: pass 0.837 (indeterminate 0); failing 49: common block fails 26, both blocks pass but joint fails 19, rare block fails 4; margin q90 0.001, max 0.016
+(B,C) level 4 k/L=3 mult_rcs: pass 0.703 (indeterminate 0); failing 89: common block fails 51, both blocks pass but joint fails 22, rare block fails 16; margin q90 0.002, max 0.372
+(B,C) level 4 k/L=3 ppml: pass 0.863 (indeterminate 0); failing 41: common block fails 27, both blocks pass but joint fails 13, rare block fails 1; margin q90 0.000, max 0.009
+(A) level 6 L=132 ppml: negative marginal shares 0.0027; elasticity 1/50/99 pct 0.20/0.89/1.55, min -2.57; full sample PD True (lambda_min 9.74e-08), mean penalty 1.161; cells 21: covered 8, all-goods pass 5, active pass 17
+(B,C) level 6 k/L=3 additive: pass 0.003 (indeterminate 0); failing 299: common block fails 283, both blocks pass but joint fails 3, rare block fails 13; margin q90 0.036, max 0.099
+(B,C) level 6 k/L=3 mult: pass 0.267 (indeterminate 0); failing 220: common block fails 155, both blocks pass but joint fails 41, rare block fails 24; margin q90 0.001, max 0.033
+(B,C) level 6 k/L=3 mult_rcs: pass 0.110 (indeterminate 0); failing 267: common block fails 193, both blocks pass but joint fails 31, rare block fails 43; margin q90 0.021, max 0.353
+(B,C) level 6 k/L=3 ppml: pass 0.620 (indeterminate 1); failing 114: common block fails 31, both blocks pass but joint fails 41, rare block fails 42; margin q90 0.002, max 0.014

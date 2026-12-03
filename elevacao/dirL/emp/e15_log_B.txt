@@ -1,0 +1,28 @@
+(B) level 3 base: negative marginal shares among buyers 0.060; elasticity 1/50/99 pct -3.08/1.02/13.76, min -2310.6
+(B) level 3 add_rcs: negative marginal shares among buyers 0.065; elasticity 1/50/99 pct -3.49/1.01/15.02, min -2530.6
+(B) level 3 mult: negative marginal shares among buyers 0.001; elasticity 1/50/99 pct 0.32/1.00/1.60, min -1.3
+(B) level 3 mult_rcs: negative marginal shares among buyers 0.000; elasticity 1/50/99 pct 0.29/1.01/1.70, min -0.1
+(B) level 3 k/L=3 base: pass 0.933 (indeterminate 0); margin q90 0.000, max 0.021; failing 20: nonpositive diagonal 0.55 (on <=3-buyer good 0.30); eigvec mass on <=3-buyer goods 0.35 vs share 0.03; drop <=3-buyer goods 0.957, placebo random 0.933, next-rarest 0.933
+(B) level 3 k/L=3 add_rcs: pass 0.950 (indeterminate 0); margin q90 0.000, max 0.008; failing 15: nonpositive diagonal 0.47 (on <=3-buyer good 0.27); eigvec mass on <=3-buyer goods 0.40 vs share 0.04; drop <=3-buyer goods 0.970, placebo random 0.950, next-rarest 0.950
+(B) level 3 k/L=3 mult: pass 0.983 (indeterminate 0); margin q90 0.000, max 0.011; failing 5: nonpositive diagonal 0.00 (on <=3-buyer good 0.00); eigvec mass on <=3-buyer goods 0.00 vs share 0.00; drop <=3-buyer goods 0.983, placebo random 0.983, next-rarest 0.983
+(B) level 3 k/L=3 mult_rcs: pass 0.983 (indeterminate 0); margin q90 0.000, max 0.005; failing 5: nonpositive diagonal 0.00 (on <=3-buyer good 0.00); eigvec mass on <=3-buyer goods 0.00 vs share 0.00; drop <=3-buyer goods 0.983, placebo random 0.983, next-rarest 0.983
+(B) level 4 base: negative marginal shares among buyers 0.182; elasticity 1/50/99 pct -11.15/0.87/3.72, min -3599.5
+(B) level 4 add_rcs: negative marginal shares among buyers 0.185; elasticity 1/50/99 pct -11.52/0.87/4.13, min -948.8
+(B) level 4 mult: negative marginal shares among buyers 0.001; elasticity 1/50/99 pct 0.32/0.93/1.58, min -1.7
+(B) level 4 mult_rcs: negative marginal shares among buyers 0.001; elasticity 1/50/99 pct 0.31/0.93/1.61, min -1.9
+(B) level 4 k/L=3 base: pass 0.307 (indeterminate 0); margin q90 0.044, max 0.203; failing 208: nonpositive diagonal 0.67 (on <=3-buyer good 0.55); eigvec mass on <=3-buyer goods 0.61 vs share 0.03; drop <=3-buyer goods 0.627, placebo random 0.310, next-rarest 0.370
+(B) level 4 k/L=3 add_rcs: pass 0.323 (indeterminate 0); margin q90 0.052, max 0.321; failing 203: nonpositive diagonal 0.72 (on <=3-buyer good 0.56); eigvec mass on <=3-buyer goods 0.64 vs share 0.03; drop <=3-buyer goods 0.627, placebo random 0.327, next-rarest 0.403
+(B) level 4 k/L=3 mult: pass 0.837 (indeterminate 0); margin q90 0.001, max 0.016; failing 49: nonpositive diagonal 0.10 (on <=3-buyer good 0.02); eigvec mass on <=3-buyer goods 0.38 vs share 0.03; drop <=3-buyer goods 0.913, placebo random 0.853, next-rarest 0.867
+(B) level 4 k/L=3 mult_rcs: pass 0.703 (indeterminate 0); margin q90 0.002, max 0.372; failing 89: nonpositive diagonal 0.22 (on <=3-buyer good 0.17); eigvec mass on <=3-buyer goods 0.44 vs share 0.04; drop <=3-buyer goods 0.830, placebo random 0.723, next-rarest 0.793
+(B) level 4 k/L=8 base: pass 0.603 (indeterminate 0); margin q90 0.033, max 0.081; failing 119: nonpositive diagonal 0.87 (on <=3-buyer good 0.82); eigvec mass on <=3-buyer goods 0.81 vs share 0.02; drop <=3-buyer goods 0.920, placebo random 0.607, next-rarest 0.633
+(B) level 4 k/L=8 add_rcs: pass 0.643 (indeterminate 0); margin q90 0.040, max 0.059; failing 107: nonpositive diagonal 0.82 (on <=3-buyer good 0.65); eigvec mass on <=3-buyer goods 0.75 vs share 0.03; drop <=3-buyer goods 0.907, placebo random 0.647, next-rarest 0.693
+(B) level 4 k/L=8 mult: pass 0.970 (indeterminate 0); margin q90 0.000, max 0.003; failing 9: nonpositive diagonal 0.11 (on <=3-buyer good 0.00); eigvec mass on <=3-buyer goods 0.64 vs share 0.03; drop <=3-buyer goods 0.990, placebo random 0.970, next-rarest 0.973
+(B) level 4 k/L=8 mult_rcs: pass 0.913 (indeterminate 0); margin q90 0.000, max 0.335; failing 26: nonpositive diagonal 0.58 (on <=3-buyer good 0.58); eigvec mass on <=3-buyer goods 0.71 vs share 0.02; drop <=3-buyer goods 0.980, placebo random 0.913, next-rarest 0.923
+(B) level 6 base: negative marginal shares among buyers 0.222; elasticity 1/50/99 pct -10.07/0.76/2.97, min -3599.3
+(B) level 6 add_rcs: negative marginal shares among buyers 0.223; elasticity 1/50/99 pct -10.31/0.76/3.38, min -5413.4
+(B) level 6 mult: negative marginal shares among buyers 0.003; elasticity 1/50/99 pct 0.16/0.86/1.69, min -1.5
+(B) level 6 mult_rcs: negative marginal shares among buyers 0.003; elasticity 1/50/99 pct 0.16/0.85/1.73, min -5.2
+(B) level 6 k/L=3 base: pass 0.003 (indeterminate 0); margin q90 0.036, max 0.099; failing 299: nonpositive diagonal 0.87 (on <=3-buyer good 0.76); eigvec mass on <=3-buyer goods 0.29 vs share 0.04; drop <=3-buyer goods 0.057, placebo random 0.003, next-rarest 0.010
+(B) level 6 k/L=3 add_rcs: pass 0.003 (indeterminate 0); margin q90 0.046, max 0.141; failing 299: nonpositive diagonal 0.92 (on <=3-buyer good 0.77); eigvec mass on <=3-buyer goods 0.41 vs share 0.04; drop <=3-buyer goods 0.053, placebo random 0.003, next-rarest 0.013
+(B) level 6 k/L=3 mult: pass 0.267 (indeterminate 0); margin q90 0.001, max 0.033; failing 220: nonpositive diagonal 0.20 (on <=3-buyer good 0.18); eigvec mass on <=3-buyer goods 0.25 vs share 0.04; drop <=3-buyer goods 0.483, placebo random 0.407, next-rarest 0.377
+(B) level 6 k/L=3 mult_rcs: pass 0.110 (indeterminate 0); margin q90 0.021, max 0.353; failing 267: nonpositive diagonal 0.48 (on <=3-buyer good 0.43); eigvec mass on <=3-buyer goods 0.39 vs share 0.04; drop <=3-buyer goods 0.357, placebo random 0.177, next-rarest 0.187

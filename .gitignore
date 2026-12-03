@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.lake/
+*.pdf
+dados/pof2017/txt/
+dados/pof2017/tradutores/
+*.zip

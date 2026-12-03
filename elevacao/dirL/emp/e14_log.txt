@@ -1,0 +1,4 @@
+(C') level 4 k/L=3: baseline 0.337 (clear 101, indeterminate 0, range 0.337-0.337); constrained homothetic 12 0.877 (clear 261, indeterminate 4, range 0.870-0.883)
+(C') level 4 k/L=5: baseline 0.527 (clear 158, indeterminate 0, range 0.527-0.527); constrained homothetic 12 0.970 (clear 288, indeterminate 4, range 0.960-0.973)
+(D) level 4 k/L=3 paired 300 draws: baseline 0.360 (clear 108, indeterminate 0, range 0.360-0.360); minbuy earlier 0.390 (clear 117, indeterminate 0, range 0.390-0.390); minbuy constrained 0.390 (clear 117, indeterminate 0, range 0.390-0.390)
+(D) level 6 k/L=3 paired 300 draws: baseline 0.010 (clear 3, indeterminate 0, range 0.010-0.010); minbuy earlier 0.033 (clear 9, indeterminate 1, range 0.030-0.033); minbuy constrained 0.033 (clear 9, indeterminate 1, range 0.030-0.033)

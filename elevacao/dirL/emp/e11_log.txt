@@ -1,0 +1,10 @@
+level 3 L=11: population PD in 45/45 eligible cells (n 299-3417); mean penalty median 0.28, max 0.73
+level 3 shrink: negative marginal shares 0.059; elasticity 1/50/99 pct -2.93/1.02/13.50, min -2307.9, shrink factor median 0.99, share fully shrunk 0.00
+level 3 minbuy: negative marginal shares 0.060; elasticity 1/50/99 pct -3.08/1.02/13.76, min -2310.6
+level 4 L=59: population PD in 12/14 eligible cells (n 1474-3417); mean penalty median 0.39, max 0.59
+level 4 shrink: negative marginal shares 0.178; elasticity 1/50/99 pct -10.88/0.87/3.37, min -3271.8, shrink factor median 0.99, share fully shrunk 0.02
+level 4 minbuy: negative marginal shares 0.182; elasticity 1/50/99 pct -11.15/0.87/3.72, min -3599.5
+level 6 L=132: population PD in 3/21 eligible cells (n 1194-3417); mean penalty median 1.93, max 2.88
+level 6 shrink: negative marginal shares 0.220; elasticity 1/50/99 pct -9.86/0.76/2.75, min -3271.7, shrink factor median 0.99, share fully shrunk 0.01
+level 6 minbuy: negative marginal shares 0.222; elasticity 1/50/99 pct -10.07/0.76/2.97, min -3599.3
+(2026-12-02) The cell counts above test all L goods without checking that every good has a buyer in the cell; corrected counts with coverage are in e15_log_ACD.txt (e15_imputations.py, part A).

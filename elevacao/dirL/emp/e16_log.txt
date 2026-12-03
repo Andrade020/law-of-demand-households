@@ -1,0 +1,14 @@
+level 3 L=11 mult: full-sample lambda_min(M)=1.888e-04, PD=True, mean penalty=0.372
+level 3 mult: 45 cells; all goods bought in 45; all-goods certificate 45; active-goods certificate 45 (indeterminate 0)
+level 3 L=11 mult_rcs: full-sample lambda_min(M)=1.898e-04, PD=True, mean penalty=0.382
+level 3 mult_rcs: 45 cells; all goods bought in 45; all-goods certificate 45; active-goods certificate 45 (indeterminate 0)
+level 4 L=59 mult: full-sample lambda_min(M)=3.990e-06, PD=True, mean penalty=0.449
+level 4 mult: 14 cells; all goods bought in 10; all-goods certificate 10; active-goods certificate 14 (indeterminate 0)
+level 4 L=59 mult_rcs: full-sample lambda_min(M)=4.166e-06, PD=True, mean penalty=0.450
+level 4 mult_rcs: 14 cells; all goods bought in 10; all-goods certificate 10; active-goods certificate 14 (indeterminate 0)
+level 5 L=88 mult: full-sample lambda_min(M)=1.772e-07, PD=True, mean penalty=1.437
+level 5 L=88 mult_rcs: full-sample lambda_min(M)=1.425e-07, PD=True, mean penalty=1.445
+level 6 L=132 mult: full-sample lambda_min(M)=1.136e-07, PD=True, mean penalty=1.526
+level 6 mult: 21 cells; all goods bought in 8; all-goods certificate 7; active-goods certificate 18 (indeterminate 0)
+level 6 L=132 mult_rcs: full-sample lambda_min(M)=-5.398e-08, PD=False, mean penalty=nan
+level 6 mult_rcs: 21 cells; all goods bought in 8; all-goods certificate 2; active-goods certificate 9 (indeterminate 0)
