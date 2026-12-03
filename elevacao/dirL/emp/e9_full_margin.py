@@ -37,6 +37,8 @@ INDET = []   # markets in the indeterminacy band (audit only)
 def margin_full(S, H, w, idx):
     s = S[idx]; h = H[idx]; ww = w[idx]; k = len(idx)
     act = (s > 0).any(0); s = s[:, act]; h = h[:, act]; La = s.shape[1]
+    if La == 1:   # a single active good: the tangent block is empty and the price direction is positive
+        return True, 0.0
     M = (h * ww[:, None]).T @ s / k; M = (M + M.T) / 2
     G = (s * ww[:, None]).T @ s / k
     B = np.diag((s * ww[:, None]).mean(0)) - G

@@ -1,6 +1,6 @@
-(A) additive: 132 categories 1/300; aggregated exactly to 59 196/300; reimputed at 59 194/300
-(A) mult: 132 categories 80/300; aggregated exactly to 59 289/300; reimputed at 59 288/300
-(A) ppml: 132 categories 186/300; aggregated exactly to 59 288/300; reimputed at 59 290/300
+(A) additive: 132 categories 1/300; aggregated exactly to 59 196/300; reimputed at 59 194/300; markets classified differently by aggregation and reimputation 2; passes at 132 that fail after aggregation 0
+(A) mult: 132 categories 80/300; aggregated exactly to 59 289/300; reimputed at 59 288/300; markets classified differently by aggregation and reimputation 1; passes at 132 that fail after aggregation 0
+(A) ppml: 132 categories 186/300; aggregated exactly to 59 288/300; reimputed at 59 290/300; markets classified differently by aggregation and reimputation 2; passes at 132 that fail after aggregation 0
 (B) level 4 additive: q90 all 0.04440; failing 208, q50/q90 among failing 0.00752/0.06301
 (B) level 4 add_rcs: q90 all 0.05214; failing 203, q50/q90 among failing 0.00923/0.06063
 (B) level 4 mult: q90 all 0.00050; failing 49, q50/q90 among failing 0.00106/0.00443

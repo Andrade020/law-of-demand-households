@@ -69,10 +69,11 @@ if __name__ == '__main__':
     rng = np.random.default_rng(20261216 + 10 * 6 + 3)
     idx6 = list(draws(p, cell, S6.shape[1], full[6], 3, 300, rng))
     for name in ['additive', 'mult', 'ppml']:
-        fine = sum(cert_active(S6, H6[name], w, i) for i in idx6)
-        agg = sum(cert_active(S4, H6[name] @ T.T, w, i) for i in idx6)
-        re = sum(cert_active(S4, H4[name], w, i) for i in idx6)
-        say(f'(A) {name}: 132 categories {fine}/300; aggregated exactly to 59 {agg}/300; reimputed at 59 {re}/300')
+        fine = np.array([cert_active(S6, H6[name], w, i) for i in idx6])
+        agg = np.array([cert_active(S4, H6[name] @ T.T, w, i) for i in idx6])
+        re = np.array([cert_active(S4, H4[name], w, i) for i in idx6])
+        say(f'(A) {name}: 132 categories {fine.sum()}/300; aggregated exactly to 59 {agg.sum()}/300; reimputed at 59 {re.sum()}/300; '
+            f'markets classified differently by aggregation and reimputation {(agg != re).sum()}; passes at 132 that fail after aggregation {(fine & ~agg).sum()}')
     for lv, (S, H) in {4: (S4, H4), 6: (S6, H6)}.items():
         rng = np.random.default_rng(20261216 + 10 * lv + 3)
         idx = idx6 if lv == 6 else list(draws(p, cell, S.shape[1], full[lv], 3, 300, rng))
