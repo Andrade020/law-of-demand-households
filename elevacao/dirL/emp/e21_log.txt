@@ -1,0 +1,12 @@
+(A) level 3 L=11 additive spline: full sample PD True, lambda_min/lambda_max 8.92e-04, mean penalty 0.321
+(A) level 4 L=59 additive spline: full sample PD True, lambda_min/lambda_max 9.94e-05, mean penalty 0.299
+(A) level 5 L=88 additive spline: full sample PD True, lambda_min/lambda_max 3.97e-06, mean penalty 0.760
+(A) level 6 L=132 additive spline: full sample PD True, lambda_min/lambda_max 2.78e-06, mean penalty 0.828
+(A) level 5 L=88 ppml: full sample PD True, lambda_min/lambda_max 2.67e-06, mean penalty 1.100
+(B) units 58033; imputed rent share of weighted total consumption 0.1610
+(B) first stage: weighted partial R^2 of the cubic in log income 0.6357
+(C) level 4 additive: buyer observations with elasticity < -100: 176, max budget share among them 0.00080; min elasticity -3599.5 at budget share 0.000004
+(C) level 4 additive: buyer observations with elasticity < -10: 12206, max budget share among them 0.01349; min elasticity -3599.5 at budget share 0.000004
+(C) level 6 additive: buyer observations with elasticity < -100: 377, max budget share among them 0.00080; min elasticity -3599.3 at budget share 0.000004
+(C) level 6 additive: buyer observations with elasticity < -10: 16973, max budget share among them 0.01349; min elasticity -3599.3 at budget share 0.000004
+(D) e12 run, 59 categories, k/L=3, 300 markets: all goods bought 0.217; certificate on all 59 goods 0.030; active pass 0.320
