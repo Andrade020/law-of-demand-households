@@ -1,0 +1,24 @@
+(A) additive: 132 categories 1/300; aggregated exactly to 59 196/300; reimputed at 59 194/300
+(A) mult: 132 categories 80/300; aggregated exactly to 59 289/300; reimputed at 59 288/300
+(A) ppml: 132 categories 186/300; aggregated exactly to 59 288/300; reimputed at 59 290/300
+(B) level 4 additive: q90 all 0.04440; failing 208, q50/q90 among failing 0.00752/0.06301
+(B) level 4 add_rcs: q90 all 0.05214; failing 203, q50/q90 among failing 0.00923/0.06063
+(B) level 4 mult: q90 all 0.00050; failing 49, q50/q90 among failing 0.00106/0.00443
+(B) level 4 mult_rcs: q90 all 0.00233; failing 89, q50/q90 among failing 0.00073/0.01071
+(B) level 4 ppml: q90 all 0.00022; failing 41, q50/q90 among failing 0.00051/0.00512
+(B) level 4 max over imputations: q50 0.00578, q90 0.06571, max 0.3724
+(B) level 6 additive: q90 all 0.03604; failing 299, q50/q90 among failing 0.00499/0.03606
+(B) level 6 add_rcs: q90 all 0.04578; failing 299, q50/q90 among failing 0.00575/0.04579
+(B) level 6 mult: q90 all 0.00129; failing 220, q50/q90 among failing 0.00031/0.00183
+(B) level 6 mult_rcs: q90 all 0.02060; failing 267, q50/q90 among failing 0.00086/0.02710
+(B) level 6 ppml: q90 all 0.00222; failing 114, q50/q90 among failing 0.00036/0.00493
+(B) level 6 max over imputations: q50 0.00878, q90 0.06920, max 0.3532
+(C) level 3 additive: canonical correlations min/q25/median/q75/max 0.953/0.992/0.997/0.998/1.000
+(C) level 3 mult: canonical correlations min/q25/median/q75/max 0.953/0.975/0.993/0.995/0.998
+(C) level 3 ppml: canonical correlations min/q25/median/q75/max 0.959/0.976/0.994/0.997/0.998
+(C) level 4 additive: canonical correlations min/q25/median/q75/max 0.901/0.975/0.990/0.996/0.999
+(C) level 4 mult: canonical correlations min/q25/median/q75/max 0.925/0.982/0.990/0.994/0.998
+(C) level 4 ppml: canonical correlations min/q25/median/q75/max 0.942/0.985/0.992/0.995/0.998
+(C) level 6 additive: canonical correlations min/q25/median/q75/max 0.731/0.922/0.962/0.987/0.998
+(C) level 6 mult: canonical correlations min/q25/median/q75/max 0.828/0.968/0.979/0.989/0.997
+(C) level 6 ppml: canonical correlations min/q25/median/q75/max 0.697/0.975/0.984/0.991/0.998

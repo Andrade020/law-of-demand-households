@@ -51,10 +51,21 @@ def margin_full(S, H, w, idx):
     evM = np.linalg.eigvalsh(M)
     if abs(evM[0]) <= 1e-10 * abs(evM[-1]):
         INDET.append(1)
-    bev = np.linalg.eigvalsh(BT)
-    if bev[0] <= 1e-12 * max(bev[-1], 1e-300):
+    if cert:
+        return cert, 0.0
+    bev, V = np.linalg.eigh(BT)
+    ker = bev <= 1e-12 * max(bev[-1], 1e-300)
+    if not ker.any():
+        return cert, max(0.0, eigh(-MS, BT, eigvals_only=True)[-1])
+    # singular tangent pattern (e.g. a disconnected purchase graph): a finite margin requires the Schur complement to be
+    # positive definite on the kernel of the pattern; eliminate the kernel and solve on the range (Section 5)
+    V0 = V[:, ker]; V1 = V[:, ~ker]
+    K0 = V0.T @ MS @ V0
+    if np.linalg.eigvalsh(K0)[0] <= 0:
         return cert, np.inf
-    return cert, max(0.0, eigh(-MS, BT, eigvals_only=True)[-1])
+    C = V0.T @ MS @ V1
+    R = V1.T @ MS @ V1 - C.T @ np.linalg.solve(K0, C)
+    return cert, max(0.0, eigh(-R, np.diag(bev[~ker]), eigvals_only=True)[-1])
 
 
 def run(level, H_use, S, w, p, cell, grid, reps, tag):
