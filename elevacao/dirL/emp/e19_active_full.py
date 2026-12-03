@@ -24,7 +24,7 @@ def cert_active(S, H, w, idx):
     act = (s > 0).sum(0) > 0
     s = s[:, act]; h = h[:, act]
     M = (h * ww[:, None]).T @ s / k; M = (M + M.T) / 2
-    return classify(M) == 1, act.sum()
+    return classify(M) == 1, classify(M) == 0
 
 
 if __name__ == '__main__':
@@ -38,6 +38,8 @@ if __name__ == '__main__':
         cov = nact == L
         say(f'level {lv} L={L} k={3 * L}: coverage {cov.mean():.3f}; active goods mean {nact.mean():.1f}, min {nact.min()}, max {nact.max()}')
         for name, H in Hs.items():
-            ok = np.array([cert_active(S, H, w, idx)[0] for idx in idxs])
-            say(f'   {name}: active pass {ok.mean():.3f}; all-goods pass {(ok & cov).mean():.3f}')
+            res = [cert_active(S, H, w, idx) for idx in idxs]
+            ok = np.array([r[0] for r in res]); ind = np.array([r[1] for r in res])
+            say(f'   {name}: active pass {ok.mean():.3f}; all-goods pass {(ok & cov).mean():.3f}; '
+                f'numerically indeterminate (counted as failures) {ind.sum()}')
     open('e19_log.txt', 'w').write('\n'.join(log) + '\n')
